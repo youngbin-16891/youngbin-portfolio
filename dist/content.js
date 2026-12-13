@@ -24,10 +24,10 @@ window.PORTFOLIO = {
     {
       "name": "MapleStory",
       "genre": "MMORPG",
-      "metric": "288",
+      "metric": "289",
       "unit": "LEVEL",
       "period": "네 살 무렵 형을 통해 처음 접함 · 간헐적으로 플레이하다 체인지 버닝: 루시드부터 본격 복귀",
-      "detail": "챌린저스 월드에서 새로 시작해 스카니아로 리프한 뒤 Lv.288까지 육성",
+      "detail": "챌린저스 월드에서 새로 시작해 스카니아로 리프한 뒤 Lv.289까지 육성",
       "description": "성장, 이벤트, 경제, 보상 구조 및 장기 라이브서비스 변화 경험",
       "tags": [
         "성장 & 보상",
