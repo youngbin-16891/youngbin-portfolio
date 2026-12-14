@@ -133,9 +133,8 @@ window.PORTFOLIO = {
     {
       "name": "Brown Dust 2",
       "genre": "턴제 RPG",
-      "duration": "약 6주 · 플레이 종료",
-      "durationEstimate": { "asOf": "2026-11-02", "weeks": 6, "ongoing": false },
-      "description": "무료 모집과 여러 일일 콘텐츠를 통해 수집과 플레이를 경험"
+      "duration": "이전 약 6주 플레이 · 복귀 후 플레이 중",
+      "description": "무료 모집과 여러 일일 콘텐츠를 경험했고, 복귀해 다시 플레이 중"
     }
   ],
   "pastMobileGames": [
