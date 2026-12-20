@@ -50,14 +50,12 @@ window.PORTFOLIO = {
     {
       "name": "Eternal Return",
       "genre": "MOBA / Battle Royale",
-      "duration": "약 175시간",
-      "featured": true
+      "duration": "약 175시간"
     },
     {
       "name": "Terraria",
       "genre": "Sandbox / Adventure",
-      "duration": "약 200시간",
-      "featured": true
+      "duration": "약 200시간"
     },
     {
       "name": "Valorant",
@@ -85,12 +83,14 @@ window.PORTFOLIO = {
     {
       "name": "PUBG: Battlegrounds",
       "genre": "Battle Royale",
-      "duration": "약 70시간 · 플레이 중"
+      "duration": "약 70시간 · 플레이 중",
+      "featured": true
     },
     {
       "name": "Overwatch",
       "genre": "Hero Shooter",
-      "duration": "약 70시간 · 플레이 중"
+      "duration": "약 70시간 · 플레이 중",
+      "featured": true
     },
     {
       "name": "Lost Ark",
@@ -111,7 +111,6 @@ window.PORTFOLIO = {
     },
     {
       "name": "FC Online",
-      "featured": true,
       "genre": "Sports / Football",
       "duration": "간헐적으로 장기간 이용",
       "description": "경기 빈도는 높지 않았지만, 이벤트 참여 → 보상 획득 → 재화 축적 → 선수 구매 → 스쿼드 구성으로 다시 접속한 경험"
