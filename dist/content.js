@@ -36,9 +36,9 @@ window.PORTFOLIO = {
     }
   ],
   "serviceLenses": [
-    {"game":"League of Legends","interest":"서포터 플레이 · 친구와 듀오","observation":"친구들과 다양한 모드를 함께 플레이하고 있습니다."},
-    {"game":"MapleStory","interest":"캐릭터 성장 · 일일 퀘스트 · 몬스터파크","observation":"이벤트 참여와 일일 과제를 매일 하고 있습니다."},
-    {"game":"승리의 여신: 니케","interest":"이벤트 · 일일 과제","observation":"특정 캐릭터를 확보하고 육성하는 것을 목표로 플레이하고 있습니다."}
+    {"game":"League of Legends","interest":"서포터 플레이 · 친구와 듀오","observation":"친구들과 듀오를 포함한 다양한 모드를 즐겼으며 현재는 플레이를 중단했습니다."},
+    {"game":"MapleStory","interest":"캐릭터 성장 · 일일 퀘스트 · 몬스터파크","observation":"이벤트와 일일 퀘스트를 꾸준히 진행했으며 현재는 플레이를 중단했습니다."},
+    {"game":"승리의 여신: 니케","interest":"이벤트 · 일일 과제","observation":"캐릭터 수집과 육성을 즐겼으며 현재는 플레이를 중단했습니다."}
   ],
   "experiencedGames": [
     {
@@ -62,7 +62,7 @@ window.PORTFOLIO = {
     {
       "name": "Valorant",
       "genre": "Tactical FPS",
-      "duration": "약 3년 플레이",
+      "duration": "약 3년 플레이 · 친구들과 플레이 예정",
       "featured": true
     },
     {
@@ -85,17 +85,17 @@ window.PORTFOLIO = {
     {
       "name": "PUBG: Battlegrounds",
       "genre": "Battle Royale",
-      "duration": "약 70시간"
+      "duration": "약 70시간 · 친구들과 플레이 예정"
     },
     {
       "name": "Overwatch",
       "genre": "Hero Shooter",
-      "duration": "약 70시간"
+      "duration": "약 70시간 · 친구들과 플레이 예정"
     },
     {
       "name": "Lost Ark",
       "genre": "MMORPG",
-      "duration": "단기 플레이 경험"
+      "duration": "단기 플레이 경험 · 2026년 12월 24일(목) 복귀 예정"
     },
     {
       "name": "TalesRunner",
@@ -133,8 +133,8 @@ window.PORTFOLIO = {
     {
       "name": "Brown Dust 2",
       "genre": "턴제 RPG",
-      "duration": "이전 약 6주 플레이 · 복귀 후 플레이 중",
-      "description": "무료 모집과 여러 일일 콘텐츠를 경험했고, 복귀해 다시 플레이 중"
+      "duration": "이전 약 6주 플레이 · 현재 플레이 중단",
+      "description": "복귀 후 무료 모집과 일일 콘텐츠를 경험했으며 현재는 플레이를 중단했습니다."
     }
   ],
   "pastMobileGames": [
