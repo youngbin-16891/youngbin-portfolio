@@ -95,7 +95,7 @@ window.PORTFOLIO = {
     {
       "name": "Lost Ark",
       "genre": "MMORPG",
-      "duration": "단기 플레이 경험 · 앞으로 꾸준히 플레이할 게임"
+      "duration": "플레이 중"
     },
     {
       "name": "TalesRunner",
