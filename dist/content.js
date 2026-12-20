@@ -38,7 +38,7 @@ window.PORTFOLIO = {
   "serviceLenses": [
     {"game":"League of Legends","interest":"서포터 플레이 · 친구와 듀오","observation":"친구들과 듀오를 포함한 다양한 모드를 즐겼으며 현재는 플레이를 중단했습니다."},
     {"game":"MapleStory","interest":"캐릭터 성장 · 일일 퀘스트 · 몬스터파크","observation":"이벤트와 일일 퀘스트를 꾸준히 진행했으며 현재는 플레이를 중단했습니다."},
-    {"game":"승리의 여신: 니케","interest":"이벤트 · 일일 과제","observation":"캐릭터 수집과 육성을 즐겼으며 현재는 플레이를 중단했습니다."}
+    {"game":"PUBG: Battlegrounds","interest":"배틀로얄 · 팀 플레이","observation":"친구들과 함께 플레이합니다."}
   ],
   "experiencedGames": [
     {
