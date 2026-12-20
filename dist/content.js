@@ -62,7 +62,7 @@ window.PORTFOLIO = {
     {
       "name": "Valorant",
       "genre": "Tactical FPS",
-      "duration": "약 3년 플레이 · 친구들과 할 때만 플레이",
+      "duration": "약 3년 플레이 · 친구들과 할 때만 플레이 중",
       "featured": true
     },
     {
@@ -85,12 +85,12 @@ window.PORTFOLIO = {
     {
       "name": "PUBG: Battlegrounds",
       "genre": "Battle Royale",
-      "duration": "약 70시간 · 친구들과 할 때만 플레이"
+      "duration": "약 70시간 · 친구들과 할 때만 플레이 중"
     },
     {
       "name": "Overwatch",
       "genre": "Hero Shooter",
-      "duration": "약 70시간 · 친구들과 할 때만 플레이"
+      "duration": "약 70시간 · 친구들과 할 때만 플레이 중"
     },
     {
       "name": "Lost Ark",
