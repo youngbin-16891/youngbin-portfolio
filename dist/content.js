@@ -62,7 +62,7 @@ window.PORTFOLIO = {
     {
       "name": "Valorant",
       "genre": "Tactical FPS",
-      "duration": "약 3년 플레이 · 친구들과 플레이 예정",
+      "duration": "약 3년 플레이 · 친구들과 할 때만 플레이",
       "featured": true
     },
     {
@@ -85,17 +85,17 @@ window.PORTFOLIO = {
     {
       "name": "PUBG: Battlegrounds",
       "genre": "Battle Royale",
-      "duration": "약 70시간 · 친구들과 플레이 예정"
+      "duration": "약 70시간 · 친구들과 할 때만 플레이"
     },
     {
       "name": "Overwatch",
       "genre": "Hero Shooter",
-      "duration": "약 70시간 · 친구들과 플레이 예정"
+      "duration": "약 70시간 · 친구들과 할 때만 플레이"
     },
     {
       "name": "Lost Ark",
       "genre": "MMORPG",
-      "duration": "단기 플레이 경험 · 2026년 12월 24일(목) 복귀 예정"
+      "duration": "단기 플레이 경험 · 앞으로 꾸준히 플레이할 게임"
     },
     {
       "name": "TalesRunner",
