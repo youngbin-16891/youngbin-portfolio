@@ -48,16 +48,6 @@ window.PORTFOLIO = {
       "featured": true
     },
     {
-      "name": "Eternal Return",
-      "genre": "MOBA / Battle Royale",
-      "duration": "약 175시간"
-    },
-    {
-      "name": "Terraria",
-      "genre": "Sandbox / Adventure",
-      "duration": "약 200시간"
-    },
-    {
       "name": "Valorant",
       "genre": "Tactical FPS",
       "duration": "약 3년 플레이 · 플레이 중",
@@ -71,20 +61,11 @@ window.PORTFOLIO = {
       "description": "캐주얼 레이싱과 경쟁 콘텐츠를 장기간 경험"
     },
     {
-      "name": "Tekken",
-      "genre": "Fighting",
-      "duration": "약 20시간"
-    },
-    {
-      "name": "Vampire Survivors",
-      "genre": "Roguelike / Survival",
-      "duration": "약 30시간"
-    },
-    {
-      "name": "PUBG: Battlegrounds",
-      "genre": "Battle Royale",
-      "duration": "약 70시간 · 플레이 중",
-      "featured": true
+      "name": "승리의 여신: 니케",
+      "genre": "수집형 RPG",
+      "duration": "플레이 경험",
+      "featured": true,
+      "description": "캐릭터 수집과 육성, 이벤트와 일일 과제를 경험"
     },
     {
       "name": "Overwatch",
@@ -99,6 +80,16 @@ window.PORTFOLIO = {
       "featured": true
     },
     {
+      "name": "Terraria",
+      "genre": "Sandbox / Adventure",
+      "duration": "약 200시간"
+    },
+    {
+      "name": "Eternal Return",
+      "genre": "MOBA / Battle Royale",
+      "duration": "약 175시간"
+    },
+    {
       "name": "TalesRunner",
       "genre": "Casual Racing / Platform",
       "duration": "약 50시간",
@@ -109,6 +100,16 @@ window.PORTFOLIO = {
       "genre": "Action RPG",
       "duration": "약 50시간",
       "description": "캐릭터 성장과 액션 RPG 콘텐츠 경험"
+    },
+    {
+      "name": "Vampire Survivors",
+      "genre": "Roguelike / Survival",
+      "duration": "약 30시간"
+    },
+    {
+      "name": "Tekken",
+      "genre": "Fighting",
+      "duration": "약 20시간"
     },
     {
       "name": "FC Online",
