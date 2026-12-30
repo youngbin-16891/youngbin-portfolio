@@ -63,7 +63,7 @@ window.PORTFOLIO = {
     {
       "name": "승리의 여신: 니케",
       "genre": "수집형 RPG",
-      "duration": "플레이 경험",
+      "duration": "지휘관 레벨 200 초과 · 현재 플레이 중단",
       "featured": true,
       "description": "캐릭터 수집과 육성, 이벤트와 일일 과제를 경험"
     },
@@ -76,7 +76,7 @@ window.PORTFOLIO = {
     {
       "name": "Lost Ark",
       "genre": "MMORPG",
-      "duration": "플레이 중",
+      "duration": "현재 플레이 중단",
       "featured": true
     },
     {
@@ -134,8 +134,8 @@ window.PORTFOLIO = {
     {
       "name": "Brown Dust 2",
       "genre": "턴제 RPG",
-      "duration": "이전 약 6주 플레이 · 현재 플레이 중단",
-      "description": "복귀 후 무료 모집과 일일 콘텐츠를 경험했으며 현재는 플레이를 중단했습니다."
+      "duration": "이전 약 6주 플레이 · 복귀 후 플레이 중",
+      "description": "무료 모집과 일일 콘텐츠를 경험했습니다."
     }
   ],
   "pastMobileGames": [
